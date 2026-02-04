@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env
+
+# Output
+audiobooks/
+*.mp3
+*.wav
+
+# Models (Too large for git)
+models/
+*.pth
+*.onnx
+*.bin
+
+# IDE
+.vscode/
+.idea/

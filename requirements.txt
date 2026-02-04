@@ -1,0 +1,27 @@
+# --- Core UI & Server ---
+gradio>=5.0
+fastapi
+uvicorn
+
+# --- Advanced Text Extraction ---
+# Using pymupdf for speed and unstructured for layout analysis
+pymupdf>=1.24.0
+unstructured[all-docs]
+spacy
+# Download spacy model explicitly later: python -m spacy download en_core_web_sm
+
+# --- Next-Gen TTS ---
+# Kokoro is SOTA for speed/quality on local devices
+kokoro-onnx
+soundfile
+numpy
+
+# --- Audio Engineering ---
+# Spotify's library for professional effects
+pedalboard
+scipy
+pydub
+
+# --- Utilities ---
+tqdm
+python-slugify
